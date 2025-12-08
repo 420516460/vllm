@@ -10,7 +10,7 @@ import numpy as np
 import torch
 from typing_extensions import assert_never
 
-from vllm import PoolingRequestOutput
+from vllm.outputs import PoolingRequestOutput
 
 sys_byteorder = sys.byteorder
 
